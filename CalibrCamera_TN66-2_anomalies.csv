@@ -1,0 +1,9 @@
+source_file,source_line,camera_model,CAMERA,issue,detail
+A01_T11.csv,16,T11,51-015,missing_values,"CFL, AWAR, DATE, 7.5°, 15°, 22.5°, 30°, 35°, 40°, 45°"
+A02_T11.csv,10,T11,51-040,check_date,9/31/51
+A12_T11.csv,29,T11,52-092,repeated_camera,First at A12_T11.csv:28
+A21_T11.csv,6,T11,54-223,missing_values,DATE
+A22_T11.csv,3,T11,54-251,missing_values,"TANG DIST, AWAR"
+A27_T11.csv,2,T11,54-405,missing_values,DATE
+E1_CA14.csv,28,CA14,27,camera_only,No calibration data
+E5_CA14.csv,2,CA14,125,camera_only,No calibration data
